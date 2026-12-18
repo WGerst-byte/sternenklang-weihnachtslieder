@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36558036/README.md)
 <div align="center">
   <img src="assets/images/icon.png" width="112" alt="Sternenklang – App-Icon mit goldenem Stern über einer Tanne" />
   <h1>Sternenklang</h1>
